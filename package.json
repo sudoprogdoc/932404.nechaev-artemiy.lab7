@@ -1,0 +1,24 @@
+{
+  "name": "tickets-api",
+  "version": "1.0.0",
+  "description": "REST API для билетов на мероприятие (SQLite + Express)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "keywords": [
+    "express",
+    "sqlite",
+    "crud",
+    "tickets"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "type": "commonjs"
+}
