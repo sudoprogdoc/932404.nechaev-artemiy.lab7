@@ -1,4 +1,4 @@
-# Tickets API
+# Tickets API для билетов на мероприятие
 
 REST API для билетов на мероприятие на **Node.js + Express + SQLite**.
 Учебный проект: CRUD-операции, REST-маршруты и транзакции SQLite.
